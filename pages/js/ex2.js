@@ -1,4 +1,4 @@
-function mostrarQuadrado() {
+  function mostrarQuadrado() {
     const blueSquare = document.createElement('div');
     blueSquare.style.cssText = 'width:200px;height:200px;background-color:blue;position:relative;margin:20px;';
     const redSquare = document.createElement('div');
